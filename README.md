@@ -3,7 +3,6 @@
 
 ![Build](https://img.shields.io/badge/build-passing-brightgreen)
 ![Python](https://img.shields.io/badge/python-3.14-blue)
-![License](https://img.shields.io/badge/license-Educational-lightgrey)
 
 Google Image Crawler는 Google 이미지 검색 결과에서 이미지를 자동으로 다운로드하는 Python 도구입니다. GUI(`gui.py`)와 CLI(`crawler.py`)를 제공합니다.
 
@@ -100,7 +99,7 @@ google-image-crawler-/
 
 ## 사용 시 유의사항
 
-- 다운로드한 이미지는 저작권이 있을 수 있으니 개인/교육 목적 외 사용 시 주의하세요.
+- 이용 허락이 확인된 이미지만 사용·공유하세요.
 - 과도한 요청은 서버에 부담을 줄 수 있으니 `crawl_images` 실행 시 적절한 지연을 사용하세요.
 
 ---
@@ -191,3 +190,7 @@ for keyword in keywords:
 2. 모든 패키지 설치 확인: `pip list`
 3. 인터넷 연결 확인
 4. Chrome 브라우저 설치 확인
+
+## 이미지 이용 및 로컬 파일 관리
+
+검색 결과에 표시되거나 다운로드할 수 있다는 사실이 이용 허락을 뜻하지 않습니다. 원 출처의 사용 조건을 확인하고 권한이 있는 이미지만 사용·공유하세요. `downloads/` 파일은 앱 소스 라이선스 대상이 아니며 커밋하지 마세요. Git이 이미 추적하는 파일에는 새 무시 규칙이 적용되지 않습니다.
